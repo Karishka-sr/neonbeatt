@@ -353,7 +353,6 @@ section{position:relative;scroll-margin-top:84px}
 <header class="nav" id="nav">
   <a class="brand" href="#top"><img src="assets/avatar.jpg" alt="Логотип NeonBeatt"><span>NEON<b>BEAT</b></span></a>
   <nav class="nav-links" id="navlinks">
-    <a href="#projects">Проекты</a>
     <a href="#about">Обо мне</a>
     <a href="#links">Ссылки</a>
   </nav>
@@ -370,8 +369,8 @@ section{position:relative;scroll-margin-top:84px}
         <h1>NEONBEAT</h1>
         <p class="lead">Я <b>Mikoos</b> &mdash; вайбкодер. Делаю игры, приложения и программы вместе с ИИ: от ритм-игры <b>Rytmix</b> до 3D-хоррора <b>Doors</b> и собственного мессенджера <b>MeowGram</b>. Всё показываю прямо в Telegram-канале.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">Смотреть проекты <span class="arrow">&#8595;</span></a>
-          <a class="btn btn-ghost" href="https://t.me/NeonBeatt" target="_blank" rel="noopener">Telegram-канал <span class="arrow">&#8599;</span></a>
+          <a class="btn btn-primary" href="https://t.me/NeonBeatt" target="_blank" rel="noopener">Telegram-канал <span class="arrow">&#8599;</span></a>
+          <a class="btn btn-ghost" href="#about">Обо мне <span class="arrow">&#8595;</span></a>
         </div>
         <div class="stats">
           <div class="stat"><b>06</b><span>проектов</span></div>
@@ -390,111 +389,6 @@ section{position:relative;scroll-margin-top:84px}
           <span class="orbit-chip c1">&#9656; v1.7 live</span>
           <span class="orbit-chip c2">мряу :3</span>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects" class="sec">
-    <div class="container">
-      <div class="projects-grid">
-
-        <article class="card reveal">
-          <div class="card-top"><span class="tag">Android &middot; Ритм-игра</span><span class="status live">&#9679; v1.7</span></div>
-          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/></svg></div>
-          <h3>Rytmix</h3>
-          <p>Ритм-игра в стиле osu!: круги, кольца сближения, комбо и свои карты. Выросла из NeonBeat до v1.7, плюс тестовая сборка с Material Expressive 3.</p>
-          <ul class="feats">
-            <li>30+ треков: синтвейв, чиптюн, лоуфай, драм-н-бейс, рок и хардстайл</li>
-            <li>Редактор карт с инструментами &laquo;Ноты&raquo; и &laquo;Выбор&raquo;</li>
-            <li>~55 настроек с живым предпросмотром и сменным фоном меню</li>
-          </ul>
-          <div class="chips"><span>Kotlin</span><span>osu!-стиль</span><span>Android</span></div>
-          <div class="card-links">
-            <a class="clink" href="https://github.com/Karishka-sr/Rytmix" target="_blank" rel="noopener">GitHub <span class="ar">&#8599;</span></a>
-            <a class="clink" href="https://karishka-sr.github.io/rytmix/" target="_blank" rel="noopener">Сайт <span class="ar">&#8599;</span></a>
-            <a class="clink" href="https://github.com/Karishka-sr/Rytmix-Test" target="_blank" rel="noopener">Тест ME3 <span class="ar">&#8599;</span></a>
-          </div>
-        </article>
-
-        <article class="card reveal d1">
-          <div class="card-top"><span class="tag">Android &middot; 3D-хоррор</span></div>
-          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18H6z"/><path d="M6 21h12"/><circle cx="14.5" cy="12" r="1" fill="currentColor" stroke="none"/></svg></div>
-          <h3>Doors</h3>
-          <p>Хоррор от первого лица на Kotlin + OpenGL ES 2.0. Комнаты и коридоры, монеты и Сик &mdash; обитатель 003-й двери, который не любит гостей.</p>
-          <ul class="feats">
-            <li>Комнаты, коридоры, библиотека и мини-карта</li>
-            <li>Золото в боковых комнатах и тупиках</li>
-            <li>Сик: BFS-поиск пути, ускоряется и преследует</li>
-          </ul>
-          <div class="chips"><span>Kotlin</span><span>OpenGL ES</span><span>3D</span></div>
-          <div class="card-links">
-            <a class="clink" href="https://t.me/NeonBeatt" target="_blank" rel="noopener">Девлог <span class="ar">&#8599;</span></a>
-          </div>
-        </article>
-
-        <article class="card reveal d2">
-          <div class="card-top"><span class="tag">Android &middot; Мессенджер</span></div>
-          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v12H9l-5 4z"/><circle cx="9" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r=".9" fill="currentColor" stroke="none"/></svg></div>
-          <h3>MeowGram</h3>
-          <p>Свой мессенджер с кошачьим настроением: сменные иконки, темы (включая стиль Telegram) и планы на сквозное шифрование. Мряу.</p>
-          <ul class="feats">
-            <li>Сменные иконки и темы, включая Telegram-стиль</li>
-            <li>Планы на сквозное шифрование</li>
-          </ul>
-          <div class="chips"><span>Kotlin</span><span>Темы</span><span>UI</span></div>
-          <div class="card-links">
-            <a class="clink" href="https://t.me/NeonBeatt" target="_blank" rel="noopener">Девлог <span class="ar">&#8599;</span></a>
-          </div>
-        </article>
-
-        <article class="card reveal">
-          <div class="card-top"><span class="tag">Android &middot; Лаунчер</span><span class="status live">&#9679; релиз</span></div>
-          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v10"/><path d="M8 9l4 4 4-4"/><path d="M5 20h14"/></svg></div>
-          <h3>GramHub</h3>
-          <p>Лаунчер клиентов Telegram: качает сборки прямо с GitHub, обновляет и запускает их в пару тапов. Без ручных переустановок.</p>
-          <ul class="feats">
-            <li>Тянет сборки клиентов напрямую с GitHub</li>
-            <li>Обновляет и запускает в пару тапов</li>
-          </ul>
-          <div class="chips"><span>Android</span><span>GitHub API</span></div>
-          <div class="card-links">
-            <a class="clink" href="https://github.com/Karishka-sr/gramhub" target="_blank" rel="noopener">GitHub <span class="ar">&#8599;</span></a>
-          </div>
-        </article>
-
-        <article class="card reveal d1">
-          <div class="card-top"><span class="tag">Android &middot; ИИ + UI</span><span class="status closed">&#9679; закрыт</span></div>
-          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></div>
-          <h3>DevAI Studio</h3>
-          <p>Чат с нейросетями (OpenAI, Claude, Gemini, DeepSeek, Groq, Ollama&hellip;) и визуальный конструктор Vexel. Проект приостановлен автором.</p>
-          <ul class="feats">
-            <li>OpenAI, Claude, Gemini, DeepSeek, Groq, Ollama и свой сервер</li>
-            <li>Офлайн-модели SmolLM, Qwen2.5 и TinyLlama</li>
-            <li>Vexel: слои, фигуры, экспорт PNG/SVG и 23 670 иконок</li>
-          </ul>
-          <div class="chips"><span>Compose</span><span>LLM</span><span>Vexel</span></div>
-          <div class="card-links">
-            <a class="clink" href="https://github.com/Karishka-sr/devai-studio" target="_blank" rel="noopener">GitHub <span class="ar">&#8599;</span></a>
-            <a class="clink" href="https://karishka-sr.github.io/devai-studio/" target="_blank" rel="noopener">Сайт <span class="ar">&#8599;</span></a>
-          </div>
-        </article>
-
-        <article class="card reveal d2">
-          <div class="card-top"><span class="tag">Android/PC &middot; Стратегия</span></div>
-          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></div>
-          <h3>HOI4 Mobile</h3>
-          <p>Порт Hearts of Iron 4 на телефон от тестера канала &laquo;рейх&raquo;: экономика, заводы, дивизии и сценарии.</p>
-          <ul class="feats">
-            <li>Экономика: деньги, заводы, ТНП и ресурсы</li>
-            <li>Дивизии, авиация и кастомизация техники</li>
-            <li>Сценарии: ПМВ, Kaiserreich, Холодная война, TNO, Millennium Dawn</li>
-          </ul>
-          <div class="chips"><span>RTS</span><span>Моды</span><span>Community</span></div>
-          <div class="card-links">
-            <a class="clink" href="https://t.me/NeonBeatt" target="_blank" rel="noopener">Девлог <span class="ar">&#8599;</span></a>
-          </div>
-        </article>
-
       </div>
     </div>
   </section>
