@@ -1,6 +1,6 @@
 # NEONBEAT — сайт-хаб канала
 
-Неоновая витрина Telegram-канала [@NeonBeatt](https://t.me/NeonBeatt): игры, приложения и программы от Ryxen (вайбкодер).
+Неоновая витрина Telegram-канала [@NeonBeatt](https://t.me/NeonBeatt): игры, приложения и программы от Mikoos (вайбкодер).
 
 - `index.html` — одностраничный сайт (HTML + CSS + JS, без сборки).
 - `assets/avatar.jpg` — аватар канала.
